@@ -121,3 +121,5 @@ npm start
 - `public/` oferece a interface web de contas, movimentações e extrato; a comunicação com a API é HTTP/JSON.
 
 Diagramas e explicação arquitetural: [diagrama atual do projeto](docs/Diagrama%20Arquitetural%20Atual%20-%20Banco%20Comunit%C3%A1rio%20Solid%C3%A1rio.pdf), [complemento de movimentações](docs/Banco%20Comunit%C3%A1rio%20Solid%C3%A1rio%20-%20Funcionalidade%20de%20movimenta%C3%A7%C3%B5es.pdf).
+
+Possíveis melhorias priorizadas: [Possíveis melhorias do projeto](docs/possiveis-melhorias.md).
